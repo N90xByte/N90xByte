@@ -1,43 +1,124 @@
-<h1 align="center">Hi 👋, I'm N90xByte</h1>
-<h3 align="center">A passionate developer, UI/UX enthusiast, and script wizard 🧙‍♂️</h3>
+&#x20;\<!-- N90xByte | GitHub Profile README -->
 
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+\<div align="center">
 
-- 💻 Currently working with **Python**, **C++**, and designing elegant **UI/UX** experiences  
-- 🌐 I craft beautiful and responsive **websites** from scratch  
-- 🎮 Writing game mods, tools, and **scripts for PC games and Windows** automation  
-- 🚀 Always experimenting, learning, and pushing boundaries  
-- 🔧 Custom tools, automation scripts, and dark-theme everything fan 😎  
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101827,100:00FF9C&height=200&section=header&text=N90xByte&fontSize=70&fontColor=00FF9C&animation=fadeIn&fontAlignY=38&desc=Code%20Beyond%20The%20Surface&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:101827,100:00FF9C\&height=200\&section=header\&text=N90xByte\&fontSize=70\&fontColor=00FF9C\&animation=fadeIn\&fontAlignY=38\&desc=Code%20Beyond%20The%20Surface\&descAlignY=58\&descSize=18)" />
 
----
+\<a href="[https://github.com/N90xByte](https://github.com/N90xByte)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Developer+%7C+Reverse+Engineering+Enthusiast;Breaking+Things+To+Understand+How+They+Work;Building+Tools+%26+Exploring+Systems;Code.+Analyze.+Understand.+Rebuild](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00FF9C\&center=true\&vCenter=true\&width=700\&lines=Developer+%7C+Reverse+Engineering+Enthusiast;Breaking+Things+To+Understand+How+They+Work;Building+Tools+%26+Exploring+Systems;Code.+Analyze.+Understand.+Rebuild)." alt="Typing SVG" /> \</a>
 
-### 🛠️ Tech Stack
+\<br/>
 
-![Python](https://img.shields.io/badge/-Python-333333?style=for-the-badge&logo=python)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2b%2b&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
-![Figma](https://img.shields.io/badge/-Figma-000?style=for-the-badge&logo=figma)
-![Photoshop](https://img.shields.io/badge/-Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white)
+\<img src="[https://komarev.com/ghpvc/?username=N90xByte&style=for-the-badge&color=00ff9c&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=N90xByte\&style=for-the-badge\&color=00ff9c\&label=PROFILE+VIEWS)" />
+
+\</div>
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ezstar78&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ezstar78&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ezstar78&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## `whoami`
+
+```bash
+┌──(N90xByte㉿github)-[~]
+└─$ whoami
+
+Developer | Software Explorer | Reverse Engineering Enthusiast
+
+└─$ cat about.txt
+
+I enjoy understanding how software works beneath the surface.
+From building custom tools and automation scripts
+to exploring software internals and analyzing systems.
+
+I believe the best way to understand something
+is to look beyond what it shows you.
+```
+
+- 🧠 Interested in **Reverse Engineering & Software Internals**
+- 💻 Building tools, applications and automation scripts
+- 🔬 Exploring debugging, software analysis and low-level concepts
+- ⚙️ Working with Python, C++, JavaScript and C#
+- 🌐 Experimenting with Cloudflare Workers, D1 and KV
+- 🎨 Interested in UI/UX and clean dark interfaces
 
 ---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shahram08&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## `./tech-stack`
+
+\<div align="center">
+
+### Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,cpp,cs,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,cpp,cs,js,html,css\&theme=dark)" />
+
+### Tools & Technologies
+
+\<img src="[https://skillicons.dev/icons?i=git,github,cloudflare,figma,photoshop,vscode,visualstudio&theme=dark](https://skillicons.dev/icons?i=git,github,cloudflare,figma,photoshop,vscode,visualstudio\&theme=dark)" />
+
+\</div>
 
 ---
 
-### 🚀 Let's Build Something Awesome
+## `./featured-projects`
 
-> "Code is like poetry—it’s beautiful when it flows."  
+\<div align="center">
 
-📬 Want to connect?  
-Feel free to reach out on telegram  [@N90xByte](#) or drop a message!
+\<a href="[https://github.com/N90xByte/Dark-Keyauth-v2](https://github.com/N90xByte/Dark-Keyauth-v2)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=N90xByte&repo=Dark-Keyauth-v2&theme=transparent&hide_border=true&title_color=00FF9C&icon_color=00FF9C](https://github-readme-stats.vercel.app/api/pin/?username=N90xByte\&repo=Dark-Keyauth-v2\&theme=transparent\&hide_border=true\&title_color=00FF9C\&icon_color=00FF9C)" /> \</a>
+
+\<a href="[https://github.com/N90xByte/LoveinPlayer](https://github.com/N90xByte/LoveinPlayer)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=N90xByte&repo=LoveinPlayer&theme=transparent&hide_border=true&title_color=00FF9C&icon_color=00FF9C](https://github-readme-stats.vercel.app/api/pin/?username=N90xByte\&repo=LoveinPlayer\&theme=transparent\&hide_border=true\&title_color=00FF9C\&icon_color=00FF9C)" /> \</a>
+
+\</div>
+
+**Dark KeyAuth v2**
+
+An open-source licensing and authentication system built for Cloudflare Workers.
+
+- Cloudflare Workers + D1 + KV
+- HMAC request authentication
+- ECDSA-P256 response signatures
+- Multi-language client support
+- Persian / English management panel
+
+**LoveinPlayer**
+
+A C# solution available on GitHub.
+
+---
+
+## `./github-analytics`
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=N90xByte&show_icons=true&theme=transparent&hide_border=true&title_color=00FF9C&icon_color=00FF9C&text_color=A9B1D6&rank_icon=github](https://github-readme-stats.vercel.app/api?username=N90xByte\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00FF9C\&icon_color=00FF9C\&text_color=A9B1D6\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=N90xByte&layout=compact&theme=transparent&hide_border=true&title_color=00FF9C&text_color=A9B1D6](https://github-readme-stats.vercel.app/api/top-langs/?username=N90xByte\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00FF9C\&text_color=A9B1D6)" />
+
+\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=N90xByte&theme=transparent&hide_border=true&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C](https://streak-stats.demolab.com?user=N90xByte\&theme=transparent\&hide_border=true\&ring=00FF9C\&fire=00FF9C\&currStreakLabel=00FF9C)" />
+
+\</div>
+
+---
+
+## `./contribution-graph`
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=N90xByte&bg_color=00000000&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=N90xByte\&bg_color=00000000\&color=00FF9C\&line=00FF9C\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+
+\</div>
+
+---
+
+## `./connect`
+
+\<div align="center">
+
+\<a href="[https://github.com/N90xByte](https://github.com/N90xByte)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=00FF9C)" /> \</a>
+
+\<br/>\<br/>
+
+**"Understand the system. Then understand what it hides."**
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:101827,100:050505&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00FF9C,50:101827,100:050505\&height=120\&section=footer)" />
+
+\</div>
