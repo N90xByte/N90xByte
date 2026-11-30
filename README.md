@@ -104,17 +104,27 @@ Don't just use the software. Understand it.
 
 </div>
 
+
 ---
 
 ## `04 // CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=N90xByte&bg_color=0d1117&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&hide_border=true&custom_title=N90xByte%20Contribution%20Graph" />
+<img
+  src="https://raw.githubusercontent.com/N90xByte/N90xByte/output/github-contribution-grid-snake-dark.svg"
+  width="100%"
+  alt="N90xByte Contribution Snake"
+/>
+
+<br/>
+
+**EVERY COMMIT LEAVES A TRACE.**
 
 </div>
 
 ---
+
 
 ## `05 // CONNECT`
 
