@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm SaTan</h1>
+<h1 align="center">Hi 👋, I'm N90xByte</h1>
 <h3 align="center">A passionate developer, UI/UX enthusiast, and script wizard 🧙‍♂️</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
@@ -40,4 +40,4 @@
 > "Code is like poetry—it’s beautiful when it flows."  
 
 📬 Want to connect?  
-Feel free to reach out on telegram  [@sjdstn](#) or drop a message!
+Feel free to reach out on telegram  [@N90xByte](#) or drop a message!
