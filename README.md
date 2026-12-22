@@ -74,60 +74,129 @@ Don't just use the software. Understand it.
 
 ---
 
-
 ## `02 // FEATURED PROJECTS`
 
 <div align="center">
 
-### <a href="https://github.com/N90xByte/Dark-Keyauth-v2">01 — Dark-Keyauth-v2</a>
+<sub>SELECTED WORK • OPEN SOURCE • SOFTWARE ENGINEERING</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### `01` — Dark-Keyauth-v2
 
 **Open-source License Authentication System**
 
-A Cloudflare Workers-based authentication and licensing system powered by D1 and KV, with Persian and English dashboard support.
-
-<img src="https://img.shields.io/github/stars/N90xByte/Dark-Keyauth-v2?style=for-the-badge&color=00FF9C&label=STARS" />
-<img src="https://img.shields.io/github/forks/N90xByte/Dark-Keyauth-v2?style=for-the-badge&color=00FF9C&label=FORKS" />
-<img src="https://img.shields.io/github/watchers/N90xByte/Dark-Keyauth-v2?style=for-the-badge&color=00FF9C&label=WATCHERS" />
-<img src="https://img.shields.io/github/last-commit/N90xByte/Dark-Keyauth-v2?style=for-the-badge&color=00FF9C&label=LAST%20COMMIT" />
-
-<img src="https://img.shields.io/github/commit-activity/m/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=MONTHLY%20ACTIVITY" />
-<img src="https://img.shields.io/github/issues/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=OPEN%20ISSUES" />
-
-<br/>
+A Cloudflare Workers-based authentication and licensing system powered by D1 and KV, featuring Persian and English dashboard support.
 
 <a href="https://github.com/N90xByte/Dark-Keyauth-v2">
-<img src="https://img.shields.io/badge/VIEW%20SOURCE-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00FF9C?style=flat-square&logo=github&logoColor=black" />
 </a>
 
-<br/><br/>
+</td>
+<td width="42%" valign="middle">
 
----
+<img src="https://img.shields.io/github/stars/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=STARS" />
+<img src="https://img.shields.io/github/forks/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=FORKS" />
+<img src="https://img.shields.io/github/last-commit/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=UPDATED" />
+<img src="https://img.shields.io/github/issues/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=ISSUES" />
 
-### <a href="https://github.com/N90xByte/LoveinPlayer">02 — LoveinPlayer</a>
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<img src="https://img.shields.io/github/commit-activity/m/N90xByte/Dark-Keyauth-v2?style=flat-square&color=00FF9C&label=MONTHLY%20ACTIVITY" />
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<hr/>
+</td>
+</tr>
+
+<tr>
+<td width="58%" valign="top">
+
+### `02` — LoveinPlayer
 
 **C# Media Player & Video Encryption Toolkit**
 
 A Windows-based media ecosystem featuring video encryption, decryption, playback and DarkKeyAuth integration.
 
-<img src="https://img.shields.io/github/stars/N90xByte/LoveinPlayer?style=for-the-badge&color=00FF9C&label=STARS" />
-<img src="https://img.shields.io/github/forks/N90xByte/LoveinPlayer?style=for-the-badge&color=00FF9C&label=FORKS" />
-<img src="https://img.shields.io/github/watchers/N90xByte/LoveinPlayer?style=for-the-badge&color=00FF9C&label=WATCHERS" />
-<img src="https://img.shields.io/github/last-commit/N90xByte/LoveinPlayer?style=for-the-badge&color=00FF9C&label=LAST%20COMMIT" />
-
-<img src="https://img.shields.io/github/commit-activity/m/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=MONTHLY%20ACTIVITY" />
-<img src="https://img.shields.io/github/issues/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=OPEN%20ISSUES" />
-
-<br/>
-
 <a href="https://github.com/N90xByte/LoveinPlayer">
-<img src="https://img.shields.io/badge/VIEW%20SOURCE-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00FF9C?style=flat-square&logo=github&logoColor=black" />
 </a>
 
+</td>
+<td width="42%" valign="middle">
+
+<img src="https://img.shields.io/github/stars/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=STARS" />
+<img src="https://img.shields.io/github/forks/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=FORKS" />
+<img src="https://img.shields.io/github/last-commit/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=UPDATED" />
+<img src="https://img.shields.io/github/issues/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=ISSUES" />
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<img src="https://img.shields.io/github/commit-activity/m/N90xByte/LoveinPlayer?style=flat-square&color=00FF9C&label=MONTHLY%20ACTIVITY" />
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<hr/>
+</td>
+</tr>
+
+<tr>
+<td width="58%" valign="top">
+
+### `03` — OffsetsScanner
+
+**Game Memory Analysis & Offset Detection**
+
+A Windows-based memory analysis project focused on identifying potential offset candidates through automated scanning and behavioral observation.
+
+<a href="https://github.com/N90xByte/OffsetsScanner">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00FF9C?style=flat-square&logo=github&logoColor=black" />
+</a>
+
+</td>
+<td width="42%" valign="middle">
+
+<img src="https://img.shields.io/github/stars/N90xByte/OffsetsScanner?style=flat-square&color=00FF9C&label=STARS" />
+<img src="https://img.shields.io/github/forks/N90xByte/OffsetsScanner?style=flat-square&color=00FF9C&label=FORKS" />
+<img src="https://img.shields.io/github/last-commit/N90xByte/OffsetsScanner?style=flat-square&color=00FF9C&label=UPDATED" />
+<img src="https://img.shields.io/github/issues/N90xByte/OffsetsScanner?style=flat-square&color=00FF9C&label=ISSUES" />
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<img src="https://img.shields.io/github/commit-activity/m/N90xByte/OffsetsScanner?style=flat-square&color=00FF9C&label=MONTHLY%20ACTIVITY" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<sub>Repository metrics are retrieved dynamically from public GitHub data. Badge values may be temporarily cached.</sub>
+
 </div>
-
----
-
-<sub>Project metrics are retrieved dynamically from public GitHub repository data. Values may be briefly cached by the badge provider.</sub>
 
 ---
 
@@ -144,7 +213,6 @@ A Windows-based media ecosystem featuring video encryption, decryption, playback
 <img width="75%" src="https://streak-stats.demolab.com?user=N90xByte&theme=transparent&hide_border=true&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=A9B1D6&dates=777777" />
 
 </div>
-
 
 ---
 
@@ -165,7 +233,6 @@ A Windows-based media ecosystem featuring video encryption, decryption, playback
 </div>
 
 ---
-
 
 ## `05 // CONNECT`
 
